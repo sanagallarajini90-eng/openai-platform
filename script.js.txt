@@ -1,0 +1,25 @@
+function generateOutput(){
+
+let prompt = document.getElementById("prompt").value;
+
+let result = "";
+
+if(prompt.includes("image")){
+result = "This task requires an Image AI tool like DALL-E.";
+}
+
+else if(prompt.includes("music")){
+result = "This task requires a Music AI tool like Suno.";
+}
+
+else if(prompt.includes("code")){
+result = "This task requires a Coding AI tool like Copilot.";
+}
+
+else{
+result = "This task can be handled by ChatGPT or Gemini.";
+}
+
+document.getElementById("output").innerText = result;
+
+}

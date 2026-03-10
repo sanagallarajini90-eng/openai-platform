@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>One AI Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Welcome to One AI Platform</h1>
+
+<div class="search-box">
+    <input type="text" id="prompt" placeholder="Enter your prompt...">
+    <button onclick="generateOutput()">Submit</button>
+</div>
+
+<div class="output-box">
+    <h2>Output</h2>
+    <p id="output">AI generated result appears here</p>
+</div>
+
+<h2>Available AI Tools</h2>
+
+<div class="tools">
+
+<div class="tool">ChatGPT</div>
+<div class="tool">Gemini</div>
+<div class="tool">DALL-E</div>
+<div class="tool">Suno</div>
+<div class="tool">Canva</div>
+<div class="tool">Copilot</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
